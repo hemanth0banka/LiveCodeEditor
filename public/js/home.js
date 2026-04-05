@@ -7,9 +7,9 @@ let update = true
 let aa
 let auto = false
 let aiTimeout
+let url = 'http://3.25.252.238:1000/'
 
-
-const socket = io('http://3.108.52.99:1000/', {
+const socket = io(url, {
     auth: {
         token: `Bearer ${localStorage.getItem('token')}`
     }
@@ -19,7 +19,7 @@ const err = (e) => {
     if (e.response.status === 401) {
         alert(`Session Expried , Relogin `)
         localStorage.removeItem('token')
-        window.location.href = 'http://3.108.52.99:1000/'
+        window.location.href = url
     }
     console.log(e)
 }
@@ -33,10 +33,11 @@ const send = async (p) => {
         return r.data
     }
     catch (e) {
-        return "Ai is Busy ..."
         err(e)
+        return "Ai is Busy ..."
     }
 }
+
 const editor = (data, type) => {
     document.querySelector('#editor').innerHTML = ''
     content = document.createElement('textarea');

@@ -63,7 +63,7 @@ const projects = (io) => {
         socket.on('del-doc', async ({ id }) => {
             try {
                 const doc = await document.findByIdAndDelete(id)
-                io.to(id).emit('del-doc',{id})
+                io.to(id).emit('del-doc', { id })
             }
             catch (e) {
                 console.log(e)

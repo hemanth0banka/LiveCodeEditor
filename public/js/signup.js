@@ -12,10 +12,10 @@ document.querySelector('form').addEventListener('submit', async (event) => {
             password: event.target.password.value
         })
         alert('Registered Successfully!')
-        window.location.href = 'http://3.108.52.99:1000/';
+        window.location.href = 'http://3.25.252.238:1000/';
     }
     catch (e) {
-        if(e.status === 400) alert('there is an account with this email')
+        if (e.status === 400) alert('there is an account with this email')
         console.log(e)
     }
 })
