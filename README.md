@@ -1,94 +1,81 @@
-# LiveCodeEditor   - (3.108.52.99)
+# LiveCodeEditor
 
 ![CI](https://github.com/hemanth0banka/LiveCodeEditor/actions/workflows/ci.yml/badge.svg)
 
-A full-stack real-time code editor built using Node.js, Express, MongoDB, WebSockets, and JavaScript.
-It allows users to create, edit, save, and manage documents with instant preview and cloud storage.
-The project also includes authentication, AI support, and user project management.
+A browser-based code editor for creating and managing HTML, CSS, and JavaScript projects. It combines an editor with a live preview, user authentication, project management, and Gemini-assisted suggestions.
 
----
+## Features
 
-## 🚀 Features
+- **Code editing:** Write HTML, CSS, and JavaScript in the browser.
+- **Live preview:** Preview the current project while editing.
+- **Project management:** Create, save, load, and delete user projects.
+- **File download:** Download project files.
+- **Authentication:** Sign up, log in, and recover an account using the password-reset flow.
+- **Protected sessions:** JWT-based authentication with password hashing.
+- **AI assistance:** Request code suggestions through the Gemini API.
+- **Real-time communication:** Socket.IO is used for client/server communication.
 
-### ⭐ Core Editor
+## Technology Stack
 
-* Live HTML / CSS / JavaScript editor
-* Real-time preview 
-* Project save Changes
-* File download support
-* Clean and responsive UI
+| Area | Technologies |
+|---|---|
+| Frontend | HTML, CSS, JavaScript |
+| Backend | Node.js, Express |
+| Database | MongoDB, Mongoose |
+| Real-time communication | Socket.IO |
+| AI integration | Gemini API |
+| Authentication | JWT, bcrypt |
 
-### 👤 Authentication
+## Getting Started
 
-* User signup & login
-* Forgot-password + reset password
-* JWT-based session authentication
+### Prerequisites
 
-### 💾 User Projects
+- Node.js and npm
+- MongoDB connection
+- Gemini API key for AI-assisted suggestions
+- Email-provider credentials for the configured password-recovery flow
 
-* Create new project
-* Save project
-* Load existing user projects
-* Delete project
+### Installation
 
-### 🤖 AI Features
+1. Clone the repository:
 
-* Ai suggestions (using Gemini API)
+   ```bash
+   git clone https://github.com/hemanth0banka/LiveCodeEditor.git
+   cd LiveCodeEditor
+   ```
 
-### 🔌 Realtime Features
+2. Install dependencies:
 
-* Socket.io live communication
+   ```bash
+   npm install
+   ```
 
----
+3. Create a `.env` file in the project root and configure the values used by the application:
 
-## 🛠 Tech Stack
+   ```env
+   MONGO_URI=
+   JWT_SECRET=
+   AI_API_KEY=
+   PORT=3000
+   SALT=10
+   SIB_SENDER_EMAIL=
+   SIBAPIKEY=
+   ```
 
-Frontend -  HTML, CSS, JavaScript
-Backend  -  Node.js, Express.js
-Database -  MongoDB with Mongoose 
-Realtime -  Socket.io
-Ai       -  Gemini API
-Auth     -  JWT tokens, bcrypt hashing 
-Other    -  Middleware, REST API routes 
+   Keep credentials private and do not commit the `.env` file.
 
----
+4. Start the server:
 
-## ⚙️ Installation & Setup
+   ```bash
+   node app.js
+   ```
 
-1️. Clone the repository
+5. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-` git clone https://github.com/hemanth0banka/LiveCodeEditor.git
-cd LiveCodeEditor `
+## Project Scope
 
-2️. Install dependencies
+The repository contains the application server, browser-facing editor, authentication flow, project-management functionality, and AI integration. For exact route details and implementation behavior, refer to the corresponding source files.
 
-` npm install `
+## Author
 
-3️. Create .env file
-
-Add your environment variables:
-
-`
-MONGO_URI =
-JWT_SECRET =
-AI_API_KEY =
-PORT = 3000
-SALT = 10
-SIB_SENDER_EMAIL = 
-SIBAPIKEY =
-`
-
-4️. Start the server
-
-` node app.js `
-
-5️. Open in browser
-
-` http://localhost:3000 `
-
----
-
-## ⭐ Support
-
-If you like this project, consider starring the repo ❤️
-
+Hemanth Kumar Banka · [GitHub](https://github.com/hemanth0banka)
