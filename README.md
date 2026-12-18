@@ -1,5 +1,7 @@
 # LiveCodeEditor   - (3.108.52.99)
 
+![CI](https://github.com/hemanth0banka/LiveCodeEditor/actions/workflows/ci.yml/badge.svg)
+
 A full-stack real-time code editor built using Node.js, Express, MongoDB, WebSockets, and JavaScript.
 It allows users to create, edit, save, and manage documents with instant preview and cloud storage.
 The project also includes authentication, AI support, and user project management.
